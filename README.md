@@ -75,16 +75,11 @@ Download the pretrained model weights from [Google Drive](https://drive.google.c
 
 ## 🚀 Inference
 
-After preparing the datasets and pretrained model weights, run the inference script according to the corresponding dataset configuration.
-
-<!--
-Replace this command with the actual inference command.
+After preparing the datasets and pretrained model weights, run the inference script using the following command:
 
 ```bash
 python test.py --dataset MFNet
 ```
-
--->
 
 ## 📝 Citation
 
